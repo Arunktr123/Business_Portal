@@ -1,0 +1,114 @@
+/* Apply a background image to the body or main container */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://example.com/your-image.jpg'); /* Add your desired background image URL */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dark overlay for sidebar */
+    padding: 20px;
+    color: white;
+    z-index: 10;
+    backdrop-filter: blur(5px); /* Blur effect */
+    overflow-y: auto;
+}
+
+.sidebar h4 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.nav-link {
+    color: #fff !important;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav-link i {
+    margin-right: 10px;
+}
+
+/* Hover effect for the links */
+.nav-link:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* Main Content Area */
+.content {
+    margin-left: 250px; /* Offset for sidebar */
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9); /* Light background with some opacity */
+    height: 100vh;
+    position: relative;
+    z-index: 5;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.nav-item.dropdown .dropdown-menu {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+}
+
+.nav-item .profile-icon {
+    background-color: #007bff;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.nav-item .dropdown-menu a {
+    color: #fff;
+    padding: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        position: absolute;
+        width: 100%;
+        height: auto;
+        background-color: rgba(0, 0, 0, 0.8); /* Overlay effect */
+    }
+    .content {
+        margin-left: 0;
+    }
+    .navbar {
+        position: relative;
+        z-index: 100;
+    }
+}
